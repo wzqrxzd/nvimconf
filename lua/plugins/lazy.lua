@@ -32,5 +32,9 @@ require("lazy").setup({
     'nvim-telescope/telescope.nvim', tag = '0.1.8',
     dependencies = { 'nvim-lua/plenary.nvim' }
   },
+  {
+      "mg979/vim-visual-multi",
+      branch = "master",
+  },
   'nvim-telescope/telescope-ui-select.nvim'
 });
